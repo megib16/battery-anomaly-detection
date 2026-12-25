@@ -1,0 +1,8 @@
+,"z-score, raw values","z-score, with changes","forest, raw values","forest, with changes"
+drift: events caught,0/14,14/14,2/14,6/14
+drift: rows flagged %,0.0,85.5,4.7,9.3
+spike: events caught,0/70,70/70,0/70,1/70
+spike: rows flagged %,0.0,100.0,0.0,1.4
+stuck: events caught,0/14,0/14,1/14,1/14
+stuck: rows flagged %,0.0,0.0,1.9,3.4
+false alarms per hour,6.7,48.0,14.4,25.1
