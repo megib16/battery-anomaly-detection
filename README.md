@@ -6,7 +6,7 @@ Detects unusual behaviour in the high-voltage battery data of an electric car, a
 
 70 recorded trips, sampled 10 times per second, with pack-level voltage, current, temperature and state of charge (SoC). There are no cell voltages or insulation values.
 
-Source: **TODO: name the dataset, link it and state its licence.**
+Source: M. Steinstraeter, J. Buberger, D. Trifonov (Technical University of Munich), [Battery and Heating Data in Real Driving Cycles](https://ieee-dataport.org/open-access/battery-and-heating-data-real-driving-cycles), IEEE DataPort, doi: 10.21227/6jr9-5235. Recorded with a BMW i3 (60 Ah).
 
 The data files are not part of this repository.
 
